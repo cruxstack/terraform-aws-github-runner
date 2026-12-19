@@ -40,7 +40,7 @@ resource "random_string" "github_runner_random_suffix" {
 
 module "github_runner" {
   source  = "philips-labs/github-runner/aws"
-  version = "v5.21.0" # should match local.runner_module_version
+  version = "6.1.0" # should match local.runner_module_version
 
   prefix                                  = module.github_runner_label.id
   enable_ephemeral_runners                = var.runner_ephemeral_mode_enabled
@@ -129,7 +129,7 @@ resource "random_password" "webhook" {
 
 module "runner_binaries" {
   source  = "cruxstack/artifact-packager/docker"
-  version = "1.3.6"
+  version = "1.4.0"
 
   artifact_src_type      = "directory"
   artifact_dst_directory = coalesce(var.runner_binaries_path, "${path.module}/dist")
