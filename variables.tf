@@ -120,12 +120,12 @@ variable "log_retention" {
 
 variable "vpc_id" {
   type        = string
-  description = "VPC ID to deploy example resources into."
+  description = "ID of the VPC to run the runners in."
 }
 
 variable "vpc_subnet_ids" {
   type        = list(string)
-  description = "VPC subnet ID to deploy example resources into."
+  description = "IDs of the VPC subnets to run the runners in."
 }
 
 # ================================================================== context ===
