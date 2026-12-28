@@ -37,6 +37,7 @@ variable "runner_binaries_path" {
   default     = ""
 }
 
+# tflint-ignore: terraform_unused_declarations
 variable "runner_os" {
   type        = string
   description = "Operating system for the GitHub Action runner."
