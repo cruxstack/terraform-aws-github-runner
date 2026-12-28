@@ -129,7 +129,7 @@ resource "random_password" "webhook" {
 
 module "runner_binaries" {
   source  = "cruxstack/artifact-packager/docker"
-  version = "1.4.0"
+  version = "1.4.6"
 
   artifact_src_type      = "directory"
   artifact_dst_directory = coalesce(var.runner_binaries_path, "${path.module}/dist")
